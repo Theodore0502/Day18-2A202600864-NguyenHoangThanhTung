@@ -1,0 +1,239 @@
+<!-- Session Review - Detailed Feedback -->
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Session Review</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#4F46E5", // Indigo 600
+                        "primary-container": "#4338CA", // Indigo 700
+                        "on-primary": "#FFFFFF",
+                        "primary-fixed-dim": "#818CF8", 
+                        "primary-fixed": "#EEF2F6",
+                        secondary: "#10B981", // Emerald 500
+                        "secondary-container": "#D1FAE5", 
+                        "on-secondary-container": "#065F46", 
+                        tertiary: "#7C3AED", // Violet 600
+                        "tertiary-container": "#F5F3FF", 
+                        "on-tertiary-container": "#4C1D95", 
+                        background: "#F8FAFC", // Slate 50
+                        surface: "#FFFFFF",
+                        "on-surface": "#0F172A", // Slate 900
+                        "on-surface-variant": "#475569", // Slate 600
+                        outline: "#94A3B8", // Slate 400
+                        "outline-variant": "#E2E8F0", // Slate 200
+                        error: "#EF4444", // Red 500
+                        "error-container": "#FEE2E2", 
+                        "on-error-container": "#991B1B", 
+                        "surface-container": "#F1F5F9",
+                        "surface-container-low": "#F8FAFC",
+                        "surface-container-lowest": "#FFFFFF",
+                        "surface-container-high": "#E2E8F0",
+                        "surface-container-highest": "#CBD5E1",
+                        "on-primary-fixed": "#1E1B4B",
+                        "on-primary-fixed-variant": "#312E81",
+                        "on-secondary-fixed": "#064E3B",
+                        "on-secondary-fixed-variant": "#047857",
+                        "on-tertiary-fixed": "#581C87",
+                        "on-tertiary-fixed-variant": "#6D28D9",
+                        "inverse-surface": "#0F172A",
+                        "inverse-on-surface": "#F8FAFC",
+                        "inverse-primary": "#C7D2FE",
+                        "surface-bright": "#FFFFFF",
+                        "surface-dim": "#F1F5F9",
+                        "surface-variant": "#F1F5F9",
+                        "tertiary-fixed-dim": "#DDD6FE",
+                        "on-tertiary": "#FFFFFF",
+                        "on-secondary": "#FFFFFF",
+                        "on-error": "#FFFFFF"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.375rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "3xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "xs": "4px",
+                        "base": "4px",
+                        "container-padding": "24px",
+                        "xl": "32px",
+                        "md": "16px",
+                        "lg": "24px",
+                        "gutter": "20px",
+                        "sm": "8px"
+                    },
+                    fontFamily: {
+                        sans: ["Plus Jakarta Sans", "Inter", "sans-serif"],
+                        headline: ["Plus Jakarta Sans", "sans-serif"],
+                        body: ["Plus Jakarta Sans", "sans-serif"]
+                    }
+                }
+            }
+        }
+      </script>
+<style>
+        .material-symbols-outlined {
+          font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .icon-filled {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+      </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-sans antialiased pb-[100px]">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center px-container-padding h-16 bg-surface border-b border-outline-variant">
+<button class="w-12 h-12 flex items-center justify-center text-on-surface-variant hover:bg-surface-container-low transition-colors active:opacity-70 transition-opacity rounded-full -ml-sm">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+<div class="flex-1 text-center">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary font-bold">Session Review</h1>
+</div>
+<button class="text-primary font-label-md text-label-md hover:bg-surface-container-low transition-colors active:opacity-70 transition-opacity px-sm py-xs rounded">
+            End Session
+        </button>
+</header>
+<!-- Main Canvas -->
+<main class="pt-[80px] px-container-padding space-y-lg max-w-md mx-auto">
+<!-- Summary Card -->
+<section class="bg-surface-container-lowest rounded-xl p-md premium-shadow interactive-card border border-outline-variant/30">
+<h2 class="font-title-md text-title-md text-on-surface mb-md">Session Metrics</h2>
+<div class="grid grid-cols-2 gap-md">
+<div class="bg-surface-container-low p-sm rounded-lg flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant mb-xs">Speaking time</span>
+<span class="font-body-lg text-body-lg text-on-surface font-semibold flex items-center gap-xs">
+<span class="material-symbols-outlined text-primary text-[18px]" data-icon="timer">timer</span>
+                        3m 40s
+                    </span>
+</div>
+<div class="bg-surface-container-low p-sm rounded-lg flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant mb-xs">Questions answered</span>
+<span class="font-body-lg text-body-lg text-on-surface font-semibold flex items-center gap-xs">
+<span class="material-symbols-outlined text-primary text-[18px]" data-icon="forum">forum</span>
+                        4
+                    </span>
+</div>
+<div class="bg-surface-container-low p-sm rounded-lg flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant mb-xs">Hints used</span>
+<span class="font-body-lg text-body-lg text-on-surface font-semibold flex items-center gap-xs">
+<span class="material-symbols-outlined text-tertiary text-[18px]" data-icon="lightbulb">lightbulb</span>
+                        2
+                    </span>
+</div>
+<div class="bg-surface-container-low p-sm rounded-lg flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant mb-xs">Retries</span>
+<span class="font-body-lg text-body-lg text-on-surface font-semibold flex items-center gap-xs">
+<span class="material-symbols-outlined text-tertiary text-[18px]" data-icon="refresh">refresh</span>
+                        1
+                    </span>
+</div>
+</div>
+</section>
+<!-- Feedback Section -->
+<section class="space-y-sm">
+<h2 class="font-title-md text-title-md text-on-surface ml-xs">Feedback Breakdown</h2>
+<div class="space-y-sm">
+<!-- Fluency -->
+<div class="bg-surface-container-lowest rounded-xl p-md premium-shadow interactive-card border border-outline-variant/30 flex gap-md items-start">
+<div class="w-8 h-8 rounded-full bg-primary-container/20 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-[16px]" data-icon="water_drop">water_drop</span>
+</div>
+<div>
+<h3 class="font-label-md text-label-md text-on-surface font-semibold mb-xs">Fluency</h3>
+<p class="font-sans text-body-md text-on-surface-variant">Good flow, but some long pauses.</p>
+</div>
+</div>
+<!-- Vocabulary -->
+<div class="bg-surface-container-lowest rounded-xl p-md premium-shadow interactive-card border border-outline-variant/30 flex gap-md items-start">
+<div class="w-8 h-8 rounded-full bg-secondary-container/30 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary text-[16px]" data-icon="menu_book">menu_book</span>
+</div>
+<div>
+<h3 class="font-label-md text-label-md text-on-surface font-semibold mb-xs">Vocabulary</h3>
+<p class="font-sans text-body-md text-on-surface-variant">Used simple but relevant words.</p>
+</div>
+</div>
+<!-- Grammar -->
+<div class="bg-surface-container-lowest rounded-xl p-md premium-shadow interactive-card border border-outline-variant/30 flex gap-md items-start">
+<div class="w-8 h-8 rounded-full bg-error-container/30 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-error text-[16px]" data-icon="rule">rule</span>
+</div>
+<div>
+<h3 class="font-label-md text-label-md text-on-surface font-semibold mb-xs">Grammar</h3>
+<p class="font-sans text-body-md text-on-surface-variant">Review past tense structure.</p>
+</div>
+</div>
+<!-- Pronunciation (Uncertainty State) -->
+<div class="bg-surface-bright rounded-xl p-md premium-shadow interactive-card border border-tertiary-fixed-dim border-dashed flex gap-md items-start relative overflow-hidden">
+<div class="absolute top-0 right-0 w-16 h-16 bg-gradient-to-bl from-tertiary-fixed-dim/20 to-transparent pointer-events-none rounded-tr-xl"></div>
+<div class="w-8 h-8 rounded-full bg-tertiary-container/10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-tertiary text-[16px]" data-icon="help">help</span>
+</div>
+<div class="flex-1">
+<div class="flex items-center justify-between mb-xs">
+<h3 class="font-label-md text-label-md text-tertiary font-semibold">Pronunciation</h3>
+<span class="bg-surface-container-high text-tertiary font-label-sm text-label-sm px-xs py-0.5 rounded">Low Confidence</span>
+</div>
+<p class="font-sans text-body-md text-on-surface-variant italic">AI is not fully sure because audio was unclear.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Evidence Section -->
+<section class="bg-surface-container-lowest rounded-xl p-md premium-shadow interactive-card border border-outline-variant/30 space-y-md">
+<div class="flex items-center justify-between">
+<h2 class="font-title-md text-title-md text-on-surface">Grammar Highlight</h2>
+<div class="flex items-center gap-xs text-secondary">
+<span class="material-symbols-outlined text-[16px]" data-icon="verified" data-weight="fill">verified</span>
+<span class="font-label-sm text-label-sm font-medium">AI confidence: Medium</span>
+</div>
+</div>
+<div class="space-y-sm relative">
+<!-- Original -->
+<div class="bg-error-container/10 p-md rounded-lg border-l-4 border-error">
+<span class="font-label-sm text-label-sm text-error font-semibold uppercase tracking-wider block mb-xs">You said</span>
+<p class="font-sans text-body-md text-on-surface line-through decoration-error/50">Yesterday I <span class="bg-error-container text-on-error-container px-1 rounded">go</span> to badminton practice.</p>
+</div>
+<!-- Correction -->
+<div class="bg-secondary-container/10 p-md rounded-lg border-l-4 border-secondary">
+<span class="font-label-sm text-label-sm text-secondary font-semibold uppercase tracking-wider block mb-xs">Suggested</span>
+<p class="font-sans text-body-md text-on-surface">Yesterday I <span class="bg-secondary-container text-on-secondary-container px-1 rounded font-medium">went</span> to badminton practice.</p>
+</div>
+</div>
+<!-- Controls -->
+<div class="pt-sm space-y-sm">
+<button class="w-full gradient-btn text-white font-label-md text-label-md py-sm rounded-lg flex items-center justify-center gap-xs hover:bg-primary transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined text-[18px]" data-icon="record_voice_over">record_voice_over</span>
+                    Practice this sentence
+                </button>
+<div class="flex gap-sm">
+<button class="flex-1 bg-surface-container border border-outline-variant text-on-surface-variant font-label-md text-label-md py-sm rounded-lg hover:bg-surface-container-high transition-colors active:scale-95 duration-200">
+                        This feedback is wrong
+                    </button>
+<button class="flex-1 bg-surface-container border border-outline-variant text-primary font-label-md text-label-md py-sm rounded-lg hover:bg-surface-container-high transition-colors active:scale-95 duration-200 flex items-center justify-center gap-xs">
+<span class="material-symbols-outlined text-[16px]" data-icon="bookmark">bookmark</span>
+                        Save for next
+                    </button>
+</div>
+</div>
+</section>
+</main>
+</body></html>

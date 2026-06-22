@@ -1,0 +1,183 @@
+<!-- Fix Feedback & Recovery -->
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Fix Feedback</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#4F46E5", // Indigo 600
+                        "primary-container": "#4338CA", // Indigo 700
+                        "on-primary": "#FFFFFF",
+                        "primary-fixed-dim": "#818CF8", 
+                        "primary-fixed": "#EEF2F6",
+                        secondary: "#10B981", // Emerald 500
+                        "secondary-container": "#D1FAE5", 
+                        "on-secondary-container": "#065F46", 
+                        tertiary: "#7C3AED", // Violet 600
+                        "tertiary-container": "#F5F3FF", 
+                        "on-tertiary-container": "#4C1D95", 
+                        background: "#F8FAFC", // Slate 50
+                        surface: "#FFFFFF",
+                        "on-surface": "#0F172A", // Slate 900
+                        "on-surface-variant": "#475569", // Slate 600
+                        outline: "#94A3B8", // Slate 400
+                        "outline-variant": "#E2E8F0", // Slate 200
+                        error: "#EF4444", // Red 500
+                        "error-container": "#FEE2E2", 
+                        "on-error-container": "#991B1B", 
+                        "surface-container": "#F1F5F9",
+                        "surface-container-low": "#F8FAFC",
+                        "surface-container-lowest": "#FFFFFF",
+                        "surface-container-high": "#E2E8F0",
+                        "surface-container-highest": "#CBD5E1",
+                        "on-primary-fixed": "#1E1B4B",
+                        "on-primary-fixed-variant": "#312E81",
+                        "on-secondary-fixed": "#064E3B",
+                        "on-secondary-fixed-variant": "#047857",
+                        "on-tertiary-fixed": "#581C87",
+                        "on-tertiary-fixed-variant": "#6D28D9",
+                        "inverse-surface": "#0F172A",
+                        "inverse-on-surface": "#F8FAFC",
+                        "inverse-primary": "#C7D2FE",
+                        "surface-bright": "#FFFFFF",
+                        "surface-dim": "#F1F5F9",
+                        "surface-variant": "#F1F5F9",
+                        "tertiary-fixed-dim": "#DDD6FE",
+                        "on-tertiary": "#FFFFFF",
+                        "on-secondary": "#FFFFFF",
+                        "on-error": "#FFFFFF"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.375rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "3xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "xs": "4px",
+                        "base": "4px",
+                        "container-padding": "24px",
+                        "xl": "32px",
+                        "md": "16px",
+                        "lg": "24px",
+                        "gutter": "20px",
+                        "sm": "8px"
+                    },
+                    fontFamily: {
+                        sans: ["Plus Jakarta Sans", "Inter", "sans-serif"],
+                        headline: ["Plus Jakarta Sans", "sans-serif"],
+                        body: ["Plus Jakarta Sans", "sans-serif"]
+                    }
+                }
+            }
+        }
+      </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased font-sans h-screen flex flex-col">
+<!-- TopAppBar Component -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center px-container-padding h-16 bg-surface dark:bg-surface text-primary dark:text-primary-fixed premium-shadow interactive-card border-b border-outline-variant">
+<button aria-label="close" class="w-10 h-10 flex items-center justify-center text-on-surface-variant hover:bg-surface-container-low transition-colors rounded-full active:opacity-70 transition-opacity">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+<div class="flex-1 text-center">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary dark:text-primary-fixed font-bold tracking-tight">Current Topic</h1>
+</div>
+<button class="px-sm py-xs text-on-surface-variant hover:bg-surface-container-low transition-colors rounded active:opacity-70 transition-opacity">
+<span class="font-label-md text-label-md">End Session</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 overflow-y-auto pt-20 pb-safe px-container-padding space-y-lg mt-md">
+<!-- Context / Title -->
+<div>
+<h2 class="font-title-md text-title-md text-on-surface">Fix Feedback</h2>
+</div>
+<!-- AI Chat Bubble -->
+<div class="flex items-start gap-sm">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center overflow-hidden shrink-0 mt-1 premium-shadow interactive-card">
+<span class="material-symbols-outlined text-primary text-[20px]" data-icon="smart_toy">smart_toy</span>
+</div>
+<div class="gradient-btn text-white rounded-[24px] rounded-tl-sm px-md py-sm max-w-[85%] premium-shadow interactive-card">
+<p class="font-sans text-body-md">Thanks. What should I adjust?</p>
+</div>
+</div>
+<!-- Options List -->
+<div class="space-y-sm">
+<!-- Selected Option -->
+<button class="w-full text-left bg-surface-container-lowest border-2 border-primary rounded-xl px-md py-md flex items-center justify-between shadow-[0px_8px_20px_rgba(37,99,235,0.15)] active:scale-[0.98] transition-transform">
+<span class="font-body-lg text-body-lg font-medium text-on-surface">The question was too hard</span>
+<span class="material-symbols-outlined text-primary" data-icon="check_circle" data-weight="fill" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</button>
+<!-- Unselected Options -->
+<button class="w-full text-left bg-surface-container-lowest border border-outline-variant rounded-xl px-md py-md flex items-center justify-between premium-shadow interactive-card active:scale-[0.98] transition-transform">
+<span class="font-body-lg text-body-lg text-on-surface-variant">The vocabulary feedback is not accurate</span>
+<span class="material-symbols-outlined text-outline-variant" data-icon="radio_button_unchecked">radio_button_unchecked</span>
+</button>
+<button class="w-full text-left bg-surface-container-lowest border border-outline-variant rounded-xl px-md py-md flex items-center justify-between premium-shadow interactive-card active:scale-[0.98] transition-transform">
+<span class="font-body-lg text-body-lg text-on-surface-variant">I want to retry this answer</span>
+<span class="material-symbols-outlined text-outline-variant" data-icon="radio_button_unchecked">radio_button_unchecked</span>
+</button>
+<button class="w-full text-left bg-surface-container-lowest border border-outline-variant rounded-xl px-md py-md flex items-center justify-between premium-shadow interactive-card active:scale-[0.98] transition-transform">
+<span class="font-body-lg text-body-lg text-on-surface-variant">Don’t save this feedback</span>
+<span class="material-symbols-outlined text-outline-variant" data-icon="radio_button_unchecked">radio_button_unchecked</span>
+</button>
+</div>
+<!-- AI Confirmation Card (Bento Style) -->
+<div class="bg-surface-container-low rounded-xl p-md border border-surface-container premium-shadow interactive-card flex gap-md items-start">
+<div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-[18px]" data-icon="info">info</span>
+</div>
+<div>
+<p class="font-sans text-body-md text-on-surface-variant leading-relaxed">
+                     Got it. I’ll lower the question difficulty for this session and ask a simpler follow-up.
+                 </p>
+</div>
+</div>
+<!-- New Action Area -->
+<div class="bg-surface-container-lowest rounded-xl p-md border border-outline-variant premium-shadow interactive-card mt-xl space-y-md">
+<div>
+<span class="inline-block bg-primary/10 text-primary font-sans text-xs font-semibold px-2.5 py-1 rounded-full mb-2">New easier question</span>
+<h3 class="font-title-md text-title-md text-on-surface">What do you like about badminton?</h3>
+</div>
+<!-- Primary Action -->
+<button class="w-full gradient-btn text-white font-body-lg text-body-lg font-medium py-3 rounded-lg premium-shadow interactive-card hover:bg-primary/90 active:scale-[0.98] transition-all flex justify-center items-center gap-2">
+<span class="material-symbols-outlined" data-icon="mic">mic</span>
+                Continue Speaking
+            </button>
+<!-- Secondary Actions Stacked -->
+<div class="space-y-sm pt-sm border-t border-outline-variant">
+<button class="w-full bg-transparent border border-primary text-primary hover:bg-primary/5 transition-all font-sans text-body-md font-medium py-2 rounded-lg hover:bg-primary/5 active:scale-[0.98] transition-all">
+                    Save this preference for next time
+                </button>
+<button class="w-full bg-transparent border border-outline-variant text-on-surface-variant font-sans text-body-md font-medium py-2 rounded-lg hover:bg-surface-container-low active:scale-[0.98] transition-all">
+                    Use only for today
+                </button>
+</div>
+</div>
+<!-- Privacy Card -->
+<div class="bg-surface-container-lowest rounded-xl p-sm border border-outline-variant premium-shadow interactive-card flex gap-sm items-center opacity-80 mt-lg mb-xl">
+<span class="material-symbols-outlined text-on-surface-variant text-[16px] shrink-0 ml-1" data-icon="lock">lock</span>
+<p class="font-label-md text-label-md text-on-surface-variant">
+                 AI can adjust this session now. Saving for future sessions requires your confirmation. AI will not share this result automatically.
+             </p>
+</div>
+</main>
+<!-- Navigation Suppressed as this is a task-focused screen with a close action -->
+</body></html>

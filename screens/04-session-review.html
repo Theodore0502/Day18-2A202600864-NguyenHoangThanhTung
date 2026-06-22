@@ -1,0 +1,287 @@
+<!-- Session Review -->
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Session Review</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#4F46E5", // Indigo 600
+                        "primary-container": "#4338CA", // Indigo 700
+                        "on-primary": "#FFFFFF",
+                        "primary-fixed-dim": "#818CF8", 
+                        "primary-fixed": "#EEF2F6",
+                        secondary: "#10B981", // Emerald 500
+                        "secondary-container": "#D1FAE5", 
+                        "on-secondary-container": "#065F46", 
+                        tertiary: "#7C3AED", // Violet 600
+                        "tertiary-container": "#F5F3FF", 
+                        "on-tertiary-container": "#4C1D95", 
+                        background: "#F8FAFC", // Slate 50
+                        surface: "#FFFFFF",
+                        "on-surface": "#0F172A", // Slate 900
+                        "on-surface-variant": "#475569", // Slate 600
+                        outline: "#94A3B8", // Slate 400
+                        "outline-variant": "#E2E8F0", // Slate 200
+                        error: "#EF4444", // Red 500
+                        "error-container": "#FEE2E2", 
+                        "on-error-container": "#991B1B", 
+                        "surface-container": "#F1F5F9",
+                        "surface-container-low": "#F8FAFC",
+                        "surface-container-lowest": "#FFFFFF",
+                        "surface-container-high": "#E2E8F0",
+                        "surface-container-highest": "#CBD5E1",
+                        "on-primary-fixed": "#1E1B4B",
+                        "on-primary-fixed-variant": "#312E81",
+                        "on-secondary-fixed": "#064E3B",
+                        "on-secondary-fixed-variant": "#047857",
+                        "on-tertiary-fixed": "#581C87",
+                        "on-tertiary-fixed-variant": "#6D28D9",
+                        "inverse-surface": "#0F172A",
+                        "inverse-on-surface": "#F8FAFC",
+                        "inverse-primary": "#C7D2FE",
+                        "surface-bright": "#FFFFFF",
+                        "surface-dim": "#F1F5F9",
+                        "surface-variant": "#F1F5F9",
+                        "tertiary-fixed-dim": "#DDD6FE",
+                        "on-tertiary": "#FFFFFF",
+                        "on-secondary": "#FFFFFF",
+                        "on-error": "#FFFFFF"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.375rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "3xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "xs": "4px",
+                        "base": "4px",
+                        "container-padding": "24px",
+                        "xl": "32px",
+                        "md": "16px",
+                        "lg": "24px",
+                        "gutter": "20px",
+                        "sm": "8px"
+                    },
+                    fontFamily: {
+                        sans: ["Plus Jakarta Sans", "Inter", "sans-serif"],
+                        headline: ["Plus Jakarta Sans", "sans-serif"],
+                        body: ["Plus Jakarta Sans", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: #f8f9ff; }
+        .highlight-pulse { animation: subtle-pulse 2s infinite; }
+        @keyframes subtle-pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.02); }
+            100% { transform: scale(1); }
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="antialiased text-on-surface flex flex-col min-h-screen">
+<!-- TopAppBar from JSON -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center px-container-padding h-16 bg-surface dark:bg-surface border-b border-outline-variant justify-between">
+<button class="w-11 h-11 flex items-center justify-center text-primary dark:text-primary-fixed hover:bg-surface-container-low transition-colors rounded-full active:opacity-70 transition-opacity">
+<span class="material-symbols-outlined">close</span>
+</button>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary dark:text-primary-fixed font-bold">Current Topic</h1>
+<button class="h-11 px-sm flex items-center justify-center font-label-md text-label-md text-primary dark:text-primary-fixed hover:bg-surface-container-low transition-colors rounded-lg active:opacity-70 transition-opacity">
+            End Session
+        </button>
+</header>
+<main class="flex-grow pt-[88px] pb-safe px-container-padding flex flex-col gap-xl max-w-3xl mx-auto w-full">
+<!-- Header Context -->
+<div class="flex flex-col gap-xs">
+<span class="font-label-md text-label-md text-primary uppercase tracking-wider">Session Review</span>
+<h2 class="font-display-lg text-display-lg text-on-surface">Detailed Feedback</h2>
+<p class="font-sans text-body-md text-on-surface-variant">Review your performance and explore actionable insights below.</p>
+</div>
+<!-- Performance Overview Bento -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<!-- Score Card -->
+<div class="md:col-span-1 bg-surface-container-lowest rounded-xl p-lg premium-shadow interactive-card flex flex-col items-center justify-center text-center gap-sm relative overflow-hidden border border-outline-variant/30">
+<div class="absolute inset-0 bg-gradient-to-br from-primary-fixed/20 to-transparent pointer-events-none"></div>
+<h3 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wide relative z-10">Overall Performance</h3>
+<div class="relative w-24 h-24 flex items-center justify-center mt-sm relative z-10">
+<svg class="w-full h-full transform -rotate-90" viewbox="0 0 100 100">
+<circle class="text-surface-container-highest" cx="50" cy="50" fill="transparent" r="40" stroke="currentColor" stroke-width="8"></circle>
+<circle class="text-primary transition-all duration-1000 ease-out" cx="50" cy="50" fill="transparent" r="40" stroke="currentColor" stroke-dasharray="251.2" stroke-dashoffset="37.68" stroke-width="8"></circle>
+</svg>
+<span class="absolute font-display-lg text-display-lg text-primary">85</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary-fixed-dim bg-secondary/10 px-sm py-xs rounded-full mt-xs relative z-10">+5 from last session</span>
+</div>
+<!-- Summary Text Card -->
+<div class="md:col-span-2 bg-surface-container-lowest rounded-xl p-lg premium-shadow interactive-card flex flex-col justify-center gap-sm border border-outline-variant/30">
+<h3 class="font-title-md text-title-md text-on-surface flex items-center gap-xs">
+<span class="material-symbols-outlined text-secondary">trending_up</span> Consistent Progress
+                </h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                    You demonstrated excellent vocabulary retention today. Your structural phrasing was strong, though we noticed a few minor tense inconsistencies during the open discussion.
+                </p>
+</div>
+</div>
+<!-- Interactive Transcript & Feedback Split -->
+<div class="flex flex-col lg:flex-row gap-lg">
+<!-- Transcript Canvas -->
+<div class="flex-1 flex flex-col gap-sm">
+<h3 class="font-title-md text-title-md text-on-surface px-xs">Dialogue Transcript</h3>
+<div class="bg-surface-container-lowest rounded-xl p-lg premium-shadow interactive-card border border-outline-variant/30 font-body-lg text-body-lg text-on-surface leading-loose min-h-[300px]">
+<div class="flex flex-col gap-md">
+<div class="flex gap-md">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center flex-shrink-0 mt-xs">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">person</span>
+</div>
+<div class="flex-1">
+<span class="font-label-md text-label-md text-on-surface-variant block mb-xs">You</span>
+<p>Hello, I'm <span class="highlight-item bg-error-container text-on-error-container px-[6px] py-[2px] rounded-md cursor-pointer transition-all hover:opacity-80 inline-block font-medium" data-detail="You used the phrase 'looking forward for'. The correct preposition to use after 'look forward' is 'to'." data-title="Preposition Error" data-try="I am looking forward to our meeting." data-type="grammar">looking forward for</span> our meeting today. I have prepared some questions about the assignment.</p>
+</div>
+</div>
+<div class="flex gap-md">
+<div class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center flex-shrink-0 mt-xs">
+<span class="material-symbols-outlined text-[16px] text-on-primary-container">robot_2</span>
+</div>
+<div class="flex-1">
+<span class="font-label-md text-label-md text-primary block mb-xs">AI Tutor</span>
+<p>Hi there! It's great to see you. I'm ready whenever you are. Let's start with your first question regarding the structural framework.</p>
+</div>
+</div>
+<div class="flex gap-md">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center flex-shrink-0 mt-xs">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">person</span>
+</div>
+<div class="flex-1">
+<span class="font-label-md text-label-md text-on-surface-variant block mb-xs">You</span>
+<p>Yes, regarding the framework, I <span class="highlight-item bg-secondary-container text-on-secondary-container px-[6px] py-[2px] rounded-md cursor-pointer transition-all hover:opacity-80 inline-block font-medium" data-detail="Great job using specific, formal verbs ('synthesize') instead of general ones. This elevates the professionalism of your argument." data-title="Excellent Vocabulary" data-try="Continue using varied verbs like 'analyze', 'evaluate', and 'synthesize'." data-type="good">synthesized the core arguments</span> from the three required readings, but I found them contradictory.</p>
+</div>
+</div>
+<div class="flex gap-md">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center flex-shrink-0 mt-xs">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">person</span>
+</div>
+<div class="flex-1">
+<p>Also, <span class="highlight-item bg-error-container text-on-error-container px-[6px] py-[2px] rounded-md cursor-pointer transition-all hover:opacity-80 inline-block font-medium" data-detail="You started describing a past action but shifted to present tense. Keep your tenses consistent within the same clause." data-title="Tense Consistency" data-try="If I submitted the draft earlier, I would have had more time." data-type="grammar">if I submit the draft earlier, I would have had</span> more time to review the feedback.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Dynamic Feedback Panel -->
+<div class="w-full lg:w-[320px] flex flex-col gap-sm">
+<h3 class="font-title-md text-title-md text-on-surface px-xs">Insight Explorer</h3>
+<div class="bg-surface-container-low rounded-xl p-lg border border-outline-variant/50 shadow-[0px_8px_20px_rgba(37,99,235,0.05)] transition-all duration-300 min-h-[240px] flex flex-col relative overflow-hidden" id="feedback-panel">
+<!-- Empty State -->
+<div class="flex-1 flex flex-col items-center justify-center text-center gap-sm opacity-100 transition-opacity duration-300 absolute inset-0 p-lg" id="feedback-empty">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant mb-xs">
+<span class="material-symbols-outlined text-[24px]">touch_app</span>
+</div>
+<h4 class="font-title-md text-title-md text-on-surface">Select a Highlight</h4>
+<p class="font-sans text-body-md text-on-surface-variant">Tap the colored phrases in the transcript to view detailed grammatical analysis and tips.</p>
+</div>
+<!-- Active State Content (Hidden initially) -->
+<div class="flex-1 flex flex-col opacity-0 pointer-events-none transition-opacity duration-300 relative z-10" id="feedback-content">
+<div class="flex items-center gap-sm mb-md" id="feedback-header">
+<!-- Populated via JS -->
+</div>
+<h4 class="font-title-md text-title-md text-on-surface mb-xs" id="feedback-title"></h4>
+<p class="font-sans text-body-md text-on-surface-variant leading-relaxed mb-lg flex-1" id="feedback-message"></p>
+<div class="mt-auto pt-md border-t border-outline-variant/30" id="try-instead-section">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant block mb-sm">Actionable Takeaway</span>
+<div class="bg-surface-container-lowest rounded-lg p-md border border-outline-variant/50 shadow-sm relative overflow-hidden group">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-primary group-hover:w-2 transition-all"></div>
+<p class="font-sans text-body-md text-on-surface font-medium pl-sm" id="feedback-try"></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const highlights = document.querySelectorAll('.highlight-item');
+            const panel = document.getElementById('feedback-panel');
+            const emptyState = document.getElementById('feedback-empty');
+            const contentState = document.getElementById('feedback-content');
+            
+            const header = document.getElementById('feedback-header');
+            const titleEl = document.getElementById('feedback-title');
+            const msgEl = document.getElementById('feedback-message');
+            const trySection = document.getElementById('try-instead-section');
+            const tryText = document.getElementById('feedback-try');
+
+            highlights.forEach(el => {
+                el.addEventListener('click', (e) => {
+                    // Reset active states on highlights
+                    highlights.forEach(h => h.classList.remove('ring-4', 'ring-offset-2', 'ring-offset-surface-container-lowest', 'scale-105', 'z-10', 'shadow-sm'));
+                    // Apply active state
+                    el.classList.add('ring-4', 'ring-offset-2', 'ring-offset-surface-container-lowest', 'scale-105', 'z-10', 'shadow-sm');
+
+                    // Extract data
+                    const type = el.getAttribute('data-type');
+                    const title = el.getAttribute('data-title');
+                    const detail = el.getAttribute('data-detail');
+                    const tryInst = el.getAttribute('data-try');
+
+                    // Swap visibility
+                    emptyState.classList.replace('opacity-100', 'opacity-0');
+                    emptyState.classList.add('pointer-events-none');
+                    contentState.classList.replace('opacity-0', 'opacity-100');
+                    contentState.classList.remove('pointer-events-none');
+
+                    // Populate data
+                    titleEl.textContent = title;
+                    msgEl.textContent = detail;
+
+                    // Style based on type
+                    if (type === 'grammar') {
+                        header.innerHTML = `
+                            <div class="w-8 h-8 rounded-full bg-error-container flex items-center justify-center">
+                                <span class="material-symbols-outlined text-[16px] text-on-error-container">edit_note</span>
+                            </div>
+                            <span class="font-label-md text-label-md text-on-error-container uppercase tracking-wider font-bold">Needs Adjustment</span>
+                        `;
+                        panel.className = 'bg-surface-container-lowest rounded-xl p-lg border-2 border-error-container shadow-[0px_8px_20px_rgba(186,26,26,0.08)] transition-all duration-300 min-h-[240px] flex flex-col relative overflow-hidden';
+                    } else if (type === 'good') {
+                        header.innerHTML = `
+                            <div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center">
+                                <span class="material-symbols-outlined text-[16px] text-on-secondary-container">verified</span>
+                            </div>
+                            <span class="font-label-md text-label-md text-on-secondary-container uppercase tracking-wider font-bold">Strong Usage</span>
+                        `;
+                        panel.className = 'bg-surface-container-lowest rounded-xl p-lg border-2 border-secondary-container shadow-[0px_8px_20px_rgba(0,106,97,0.08)] transition-all duration-300 min-h-[240px] flex flex-col relative overflow-hidden';
+                    }
+
+                    // Handle 'Try This' section
+                    if (tryInst) {
+                        trySection.style.display = 'block';
+                        tryText.textContent = tryInst;
+                    } else {
+                        trySection.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body></html>

@@ -1,0 +1,205 @@
+<!-- Speaking Session - Live -->
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Speaking Session - AI English Tutor</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#4F46E5", // Indigo 600
+                        "primary-container": "#4338CA", // Indigo 700
+                        "on-primary": "#FFFFFF",
+                        "primary-fixed-dim": "#818CF8", 
+                        "primary-fixed": "#EEF2F6",
+                        secondary: "#10B981", // Emerald 500
+                        "secondary-container": "#D1FAE5", 
+                        "on-secondary-container": "#065F46", 
+                        tertiary: "#7C3AED", // Violet 600
+                        "tertiary-container": "#F5F3FF", 
+                        "on-tertiary-container": "#4C1D95", 
+                        background: "#F8FAFC", // Slate 50
+                        surface: "#FFFFFF",
+                        "on-surface": "#0F172A", // Slate 900
+                        "on-surface-variant": "#475569", // Slate 600
+                        outline: "#94A3B8", // Slate 400
+                        "outline-variant": "#E2E8F0", // Slate 200
+                        error: "#EF4444", // Red 500
+                        "error-container": "#FEE2E2", 
+                        "on-error-container": "#991B1B", 
+                        "surface-container": "#F1F5F9",
+                        "surface-container-low": "#F8FAFC",
+                        "surface-container-lowest": "#FFFFFF",
+                        "surface-container-high": "#E2E8F0",
+                        "surface-container-highest": "#CBD5E1",
+                        "on-primary-fixed": "#1E1B4B",
+                        "on-primary-fixed-variant": "#312E81",
+                        "on-secondary-fixed": "#064E3B",
+                        "on-secondary-fixed-variant": "#047857",
+                        "on-tertiary-fixed": "#581C87",
+                        "on-tertiary-fixed-variant": "#6D28D9",
+                        "inverse-surface": "#0F172A",
+                        "inverse-on-surface": "#F8FAFC",
+                        "inverse-primary": "#C7D2FE",
+                        "surface-bright": "#FFFFFF",
+                        "surface-dim": "#F1F5F9",
+                        "surface-variant": "#F1F5F9",
+                        "tertiary-fixed-dim": "#DDD6FE",
+                        "on-tertiary": "#FFFFFF",
+                        "on-secondary": "#FFFFFF",
+                        "on-error": "#FFFFFF"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.375rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "3xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "xs": "4px",
+                        "base": "4px",
+                        "container-padding": "24px",
+                        "xl": "32px",
+                        "md": "16px",
+                        "lg": "24px",
+                        "gutter": "20px",
+                        "sm": "8px"
+                    },
+                    fontFamily: {
+                        sans: ["Plus Jakarta Sans", "Inter", "sans-serif"],
+                        headline: ["Plus Jakarta Sans", "sans-serif"],
+                        body: ["Plus Jakarta Sans", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .pulse-ring {
+            animation: pulse-ring 2s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+        }
+        @keyframes pulse-ring {
+            0% { transform: scale(0.8); opacity: 0.5; }
+            80%, 100% { transform: scale(1.5); opacity: 0; }
+        }
+        .blinking-cursor {
+            animation: blink 1s step-end infinite;
+        }
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+        .pb-safe { padding-bottom: env(safe-area-inset-bottom, 20px); }
+        .pt-safe { padding-top: env(safe-area-inset-top, 0px); }
+        
+        /* Hide scrollbar for clean UI */
+        ::-webkit-scrollbar { display: none; }
+        body { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-sans min-h-screen flex flex-col pt-safe pb-safe">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-container-padding h-16 bg-surface dark:bg-surface border-b border-outline-variant flat no shadows pt-safe">
+<button aria-label="Close" class="w-11 h-11 flex items-center justify-center text-primary dark:text-primary-fixed hover:bg-surface-container-low transition-colors rounded-full active:opacity-70 transition-opacity">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">close</span>
+</button>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary dark:text-primary-fixed truncate px-2">Current Topic</h1>
+<button class="font-label-md text-label-md text-primary dark:text-primary-fixed hover:bg-surface-container-low transition-colors rounded-full px-3 py-2 active:opacity-70 transition-opacity">
+            End Session
+        </button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 flex flex-col mt-16 px-container-padding pb-[280px] overflow-y-auto">
+<!-- Progress Indicator -->
+<div class="flex flex-col items-center justify-center py-md mt-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant mb-xs uppercase tracking-wider">Question 2 of 4</span>
+<div class="w-full max-w-[200px] h-2 bg-surface-container-high rounded-full overflow-hidden inset-shadow">
+<div class="h-full bg-primary rounded-full transition-all duration-500" style="width: 50%;"></div>
+</div>
+</div>
+<!-- Conversation Area -->
+<div class="flex flex-col gap-lg mt-md">
+<!-- AI Bubble -->
+<div class="flex items-end gap-sm self-start max-w-[85%]">
+<div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center flex-shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-on-secondary-container text-sm" style="font-variation-settings: 'FILL' 1;">smart_toy</span>
+</div>
+<div class="bg-[#F1F5F9] text-on-surface-variant px-md py-sm rounded-2xl rounded-bl-sm premium-shadow interactive-card">
+<p class="font-sans text-body-md">What hobby do you enjoy most, and why?</p>
+</div>
+</div>
+<!-- User Live Transcript Bubble -->
+<div class="flex items-end gap-sm self-end max-w-[85%] mt-md">
+<div class="gradient-btn text-white px-md py-sm rounded-2xl rounded-br-sm premium-shadow interactive-card">
+<p class="font-sans text-body-md">
+                        I like playing badminton because it help me relax<span class="blinking-cursor inline-block w-1.5 h-4 bg-on-primary ml-1 align-middle translate-y-[-1px]"></span>
+</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Action Area (Fixed) -->
+<div class="fixed bottom-0 left-0 w-full bg-surface/95 backdrop-blur-sm z-40 border-t border-outline-variant shadow-[0px_-8px_20px_rgba(0,0,0,0.03)] pb-safe">
+<!-- Mic & Status -->
+<div class="flex flex-col items-center justify-center -mt-10 mb-md relative z-50">
+<div class="relative flex items-center justify-center w-24 h-24">
+<!-- Pulse Rings -->
+<div class="absolute inset-0 bg-primary-container rounded-full pulse-ring"></div>
+<div class="absolute inset-2 bg-primary-container rounded-full pulse-ring" style="animation-delay: 0.5s;"></div>
+<!-- Mic Button -->
+<button class="relative w-16 h-16 gradient-btn text-white rounded-full flex items-center justify-center shadow-[0px_8px_20px_rgba(37,99,235,0.15)] active:scale-95 transition-transform z-10">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">mic</span>
+</button>
+</div>
+<span class="font-label-md text-label-md text-primary mt-sm animate-pulse">Listening...</span>
+</div>
+<!-- User Controls -->
+<div class="flex justify-center gap-sm px-container-padding mb-md">
+<button class="flex items-center gap-xs px-4 py-2 rounded-full border border-primary text-primary hover:bg-primary/5 transition-all font-label-md text-label-md hover:bg-surface-container-low transition-colors active:scale-95">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 0;">lightbulb</span>
+                Need hint
+            </button>
+<button class="flex items-center gap-xs px-4 py-2 rounded-full border border-primary text-primary hover:bg-primary/5 transition-all font-label-md text-label-md hover:bg-surface-container-low transition-colors active:scale-95">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 0;">refresh</span>
+                Try again
+            </button>
+<button class="flex items-center gap-xs px-4 py-2 rounded-full border border-primary text-primary hover:bg-primary/5 transition-all font-label-md text-label-md hover:bg-surface-container-low transition-colors active:scale-95">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 0;">skip_next</span>
+                Skip
+            </button>
+</div>
+<!-- Activity Signals -->
+<div class="px-container-padding pb-md">
+<div class="bg-surface-container-lowest rounded-xl premium-shadow interactive-card border border-outline-variant/30 p-sm flex justify-between items-center text-center divide-x divide-outline-variant/30">
+<div class="flex-1 px-xs">
+<span class="block font-label-sm text-label-sm text-on-surface-variant uppercase mb-0.5">Time</span>
+<span class="block font-title-md text-body-md text-on-surface font-medium">1m 20s</span>
+</div>
+<div class="flex-1 px-xs">
+<span class="block font-label-sm text-label-sm text-on-surface-variant uppercase mb-0.5">Hints</span>
+<span class="block font-title-md text-body-md text-on-surface font-medium">0</span>
+</div>
+<div class="flex-1 px-xs">
+<span class="block font-label-sm text-label-sm text-on-surface-variant uppercase mb-0.5">Long Pause</span>
+<span class="block font-title-md text-body-md text-on-surface font-medium">none</span>
+</div>
+</div>
+</div>
+<!-- BottomNavBar spacer (since it's a structural requirement of the layout normally, but hidden here based on intent rule: linear/task-focused) -->
+</div>
+</body></html>

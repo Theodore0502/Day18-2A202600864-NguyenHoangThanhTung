@@ -1,0 +1,192 @@
+<!-- Topic Selection -->
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Topic Conversation Selection</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#4F46E5", // Indigo 600
+                        "primary-container": "#4338CA", // Indigo 700
+                        "on-primary": "#FFFFFF",
+                        "primary-fixed-dim": "#818CF8", 
+                        "primary-fixed": "#EEF2F6",
+                        secondary: "#10B981", // Emerald 500
+                        "secondary-container": "#D1FAE5", 
+                        "on-secondary-container": "#065F46", 
+                        tertiary: "#7C3AED", // Violet 600
+                        "tertiary-container": "#F5F3FF", 
+                        "on-tertiary-container": "#4C1D95", 
+                        background: "#F8FAFC", // Slate 50
+                        surface: "#FFFFFF",
+                        "on-surface": "#0F172A", // Slate 900
+                        "on-surface-variant": "#475569", // Slate 600
+                        outline: "#94A3B8", // Slate 400
+                        "outline-variant": "#E2E8F0", // Slate 200
+                        error: "#EF4444", // Red 500
+                        "error-container": "#FEE2E2", 
+                        "on-error-container": "#991B1B", 
+                        "surface-container": "#F1F5F9",
+                        "surface-container-low": "#F8FAFC",
+                        "surface-container-lowest": "#FFFFFF",
+                        "surface-container-high": "#E2E8F0",
+                        "surface-container-highest": "#CBD5E1",
+                        "on-primary-fixed": "#1E1B4B",
+                        "on-primary-fixed-variant": "#312E81",
+                        "on-secondary-fixed": "#064E3B",
+                        "on-secondary-fixed-variant": "#047857",
+                        "on-tertiary-fixed": "#581C87",
+                        "on-tertiary-fixed-variant": "#6D28D9",
+                        "inverse-surface": "#0F172A",
+                        "inverse-on-surface": "#F8FAFC",
+                        "inverse-primary": "#C7D2FE",
+                        "surface-bright": "#FFFFFF",
+                        "surface-dim": "#F1F5F9",
+                        "surface-variant": "#F1F5F9",
+                        "tertiary-fixed-dim": "#DDD6FE",
+                        "on-tertiary": "#FFFFFF",
+                        "on-secondary": "#FFFFFF",
+                        "on-error": "#FFFFFF"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.375rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "3xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "xs": "4px",
+                        "base": "4px",
+                        "container-padding": "24px",
+                        "xl": "32px",
+                        "md": "16px",
+                        "lg": "24px",
+                        "gutter": "20px",
+                        "sm": "8px"
+                    },
+                    fontFamily: {
+                        sans: ["Plus Jakarta Sans", "Inter", "sans-serif"],
+                        headline: ["Plus Jakarta Sans", "sans-serif"],
+                        body: ["Plus Jakarta Sans", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen pt-16 pb-[100px] md:pb-8 flex flex-col items-center">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface text-primary dark:text-primary-fixed font-title-md text-title-md docked full-width top-0 bg-surface dark:bg-surface border-b border-outline-variant flat no shadows fixed top-0 left-0 w-full z-50 flex items-center justify-between px-container-padding h-16">
+<div class="flex items-center gap-sm">
+<button class="text-primary dark:text-primary-fixed hover:bg-surface-container-low transition-colors active:opacity-70 transition-opacity p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary dark:text-primary-fixed font-bold tracking-tight">Current Topic</h1>
+</div>
+<button class="text-primary dark:text-primary-fixed hover:bg-surface-container-low transition-colors active:opacity-70 transition-opacity px-3 py-2 rounded-md font-label-md text-label-md">End Session</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="w-full max-w-5xl px-container-padding mt-8 flex-grow">
+<div class="mb-xl">
+<h2 class="font-display-lg text-display-lg text-on-surface mb-sm">Select a Topic</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">Choose an engaging subject to begin your conversational practice. Each session is designed to improve fluency and vocabulary.</p>
+</div>
+<!-- Bento Grid Layout for Topics -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-md">
+<!-- Topic Card 1 -->
+<article class="bg-surface-container-lowest rounded-[16px] p-container-padding premium-shadow interactive-card flex flex-col justify-between  transition-shadow duration-300">
+<div>
+<div class="flex justify-between items-start mb-md">
+<div class="w-12 h-12 bg-surface-container-low rounded-xl flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[24px]" data-icon="school" style="font-variation-settings: 'FILL' 1;">school</span>
+</div>
+<span class="bg-surface-container text-on-surface-variant font-label-sm text-label-sm px-2 py-1 rounded-full">Intermediate</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface mb-xs">Campus Life</h3>
+<p class="font-sans text-body-md text-on-surface-variant mb-md line-clamp-2">Discuss university experiences, student clubs, dormitory living, and managing academic schedules effectively.</p>
+<div class="flex items-center gap-2 mb-lg text-on-surface-variant font-label-md text-label-md">
+<span class="material-symbols-outlined text-[16px]" data-icon="schedule">schedule</span>
+<span>15 min</span>
+</div>
+</div>
+<button class="w-full gradient-btn text-white font-label-md text-label-md py-3 rounded-lg hover:opacity-90 active:scale-95 transition-all flex justify-center items-center gap-2">
+                    Start Practice
+                    <span class="material-symbols-outlined text-[16px]" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</article>
+<!-- Topic Card 2 -->
+<article class="bg-surface-container-lowest rounded-[16px] p-container-padding premium-shadow interactive-card flex flex-col justify-between  transition-shadow duration-300">
+<div>
+<div class="flex justify-between items-start mb-md">
+<div class="w-12 h-12 bg-surface-container-low rounded-xl flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[24px]" data-icon="psychology_alt" style="font-variation-settings: 'FILL' 1;">psychology_alt</span>
+</div>
+<span class="bg-surface-dim text-on-surface font-label-sm text-label-sm px-2 py-1 rounded-full">Advanced</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface mb-xs">Future of AI</h3>
+<p class="font-sans text-body-md text-on-surface-variant mb-md line-clamp-2">Explore the ethical implications, technological advancements, and societal impacts of artificial intelligence.</p>
+<div class="flex items-center gap-2 mb-lg text-on-surface-variant font-label-md text-label-md">
+<span class="material-symbols-outlined text-[16px]" data-icon="schedule">schedule</span>
+<span>25 min</span>
+</div>
+</div>
+<button class="w-full border border-primary text-primary hover:bg-primary/5 transition-all font-label-md text-label-md py-3 rounded-lg hover:bg-surface-container-low active:scale-95 transition-all flex justify-center items-center gap-2">
+                    Start Practice
+                    <span class="material-symbols-outlined text-[16px]" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</article>
+<!-- Topic Card 3 -->
+<article class="bg-surface-container-lowest rounded-[16px] p-container-padding premium-shadow interactive-card flex flex-col justify-between  transition-shadow duration-300 md:col-span-2 lg:col-span-1">
+<div>
+<div class="flex justify-between items-start mb-md">
+<div class="w-12 h-12 bg-secondary-container rounded-xl flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined text-[24px]" data-icon="eco" style="font-variation-settings: 'FILL' 1;">eco</span>
+</div>
+<span class="bg-surface-container text-on-surface-variant font-label-sm text-label-sm px-2 py-1 rounded-full">Beginner</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface mb-xs">Sustainability</h3>
+<p class="font-sans text-body-md text-on-surface-variant mb-md line-clamp-2">Talk about daily habits, recycling, renewable energy, and how individuals can contribute to a greener planet.</p>
+<div class="flex items-center gap-2 mb-lg text-on-surface-variant font-label-md text-label-md">
+<span class="material-symbols-outlined text-[16px]" data-icon="schedule">schedule</span>
+<span>10 min</span>
+</div>
+</div>
+<button class="w-full border border-primary text-primary hover:bg-primary/5 transition-all font-label-md text-label-md py-3 rounded-lg hover:bg-surface-container-low active:scale-95 transition-all flex justify-center items-center gap-2">
+                    Start Practice
+                    <span class="material-symbols-outlined text-[16px]" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</article>
+</div>
+</main>
+<!-- BottomNavBar (Visible only on mobile) -->
+<nav class="bg-surface dark:bg-surface text-primary dark:text-primary-fixed font-label-md text-label-md docked full-width bottom-0 rounded-t-xl shadow-[0px_-4px_12px_rgba(0,0,0,0.05)] bg-surface dark:bg-surface shadow-lg fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-lg py-md pb-safe md:hidden">
+<button class="flex items-center justify-center gradient-btn text-white rounded-full w-16 h-16 shadow-md hover:bg-surface-container-highest transition-all active:scale-95 duration-200">
+<span class="material-symbols-outlined text-[24px]" data-icon="lightbulb" style="font-variation-settings: 'FILL' 1;">lightbulb</span>
+</button>
+<button class="flex items-center justify-center text-on-surface-variant w-12 h-12 hover:bg-surface-container-highest rounded-full transition-all active:scale-95 duration-200">
+<span class="material-symbols-outlined text-[24px]" data-icon="mic">mic</span>
+</button>
+<button class="flex items-center justify-center text-on-surface-variant w-12 h-12 hover:bg-surface-container-highest rounded-full transition-all active:scale-95 duration-200">
+<span class="material-symbols-outlined text-[24px]" data-icon="skip_next">skip_next</span>
+</button>
+</nav>
+</body></html>
